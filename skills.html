@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+         body {
+        background: #f1f3f6;
+        margin: 0;
+        padding: 30px;
+      }
+      .container {
+        max-width: 1200px;
+        margin: 0 auto;
+      }
+      h1 {
+        text-align: center;
+        color: #1e3a8a;
+      }
+      h2 {
+        text-align: center;
+        color: #fff;
+        margin: 40px 0 20px;
+      }
+      h3 {
+        text-align: center;
+      }
+
+      /* Flexbox */
+      .flex {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 16px;
+        justify-content: center;
+      }
+      .flex .cardblue {
+        flex: 1 1 220px;
+        max-width: 284px;
+        padding: 30px 20px;
+        text-align: center;
+        color: #fff;
+        border-radius: 10px;
+        background: #2563eb;
+      }
+      .flex .cardred {
+        flex: 1 1 220px;
+        max-width: 284px;
+        padding: 30px 20px;
+        text-align: center;
+        color: #fff;
+        border-radius: 10px;
+        background: red;
+      }
+      .flex .cardgreen {
+        flex: 1 1 220px;
+        max-width: 284px;
+        padding: 30px 20px;
+        text-align: center;
+        color: #fff;
+        border-radius: 10px;
+        background: green;
+      }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1 style="color: #2563eb">Categories</h1>
+        <div class="flex">
+            <div class="cardblue">
+                <h2>Category A</h2>
+                <h3>Front-End Development</h3>
+                <p>HTML5</p>
+                <p>CSS3</p>
+                <p>JavaScript</p>
+                <p>Responsive Design</p>
+            </div>
+             <div class="cardred">
+                <h2>Categoty B</h2>
+                <h3>Programming Concepts</h3>
+                <p>Variables and Data Types</p>
+                <p>Conditional Statements</p>
+                <p>Loops</p>
+                <p>Functions</p>
+                <p>Arrays</p>
+                <p>Objects</p>
+                <p>Classes and Constructors</p>
+                <p>Inheritance</p>
+                <p>Static Methods</p>
+                <p>DOM Manipulation</p>
+            </div>
+            <div class="cardgreen">
+                <h2>Category C</h2>
+                <h3>Development Tools</h3>
+                <p>Visual Studio Code</p>
+                <p>Browser Developer Tools</p>
+                <p>Github</p>
+                <p>Github Pages</p>
+            </div>
+        </div>
+        </div>
+        
+           
+    </div>
+
+    
+</body>
+</html>
